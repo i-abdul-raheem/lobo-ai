@@ -1,0 +1,28 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+server/dist/
+web/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Env and secrets
+server/.env
+server/.env.*
+web/.env
+web/.env.*
+
+# Local data
+server/data/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/ 
